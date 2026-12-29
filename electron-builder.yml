@@ -63,11 +63,6 @@ win:
   files:
     - '!build/assets/icon.png'
     - '!build/assets/trayTemplate*.png'
-  azureSignOptions:
-    publisherName: 'Timur Atalay'
-    endpoint: 'https://wus.codesigning.azure.net'
-    certificateProfileName: 'NumaraCertProfile'
-    codeSigningAccountName: 'Numara'
 
 # NSIS installer configuration
 nsis:
