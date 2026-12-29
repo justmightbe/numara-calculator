@@ -1,7 +1,7 @@
 {
-  "name": "numara",
-  "productName": "Numara",
-  "description": "Numara Calculator",
+  "name": "numarathon",
+  "productName": "NuMarathon",
+  "description": "NuMarathon Calculator",
   "version": "8.2.2",
   "author": {
     "name": "Timur Atalay",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "homepage": "https://github.com/bornova/numara-calculator",
   "main": "src/electron/main.js",
-  "desktopName": "numara.desktop",
+  "desktopName": "numarathon.desktop",
   "type": "module",
   "scripts": {
     "prebuild": "npm run prettier && npm run lint",

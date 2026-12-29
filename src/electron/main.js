@@ -25,7 +25,7 @@ import {
 } from './window.js'
 
 if (!app.isPackaged) {
-  app.setPath('userData', path.join(app.getPath('appData'), 'Numara-Dev'))
+  app.setPath('userData', path.join(app.getPath('appData'), 'NuMarathon-Dev'))
 }
 
 if (!app.requestSingleInstanceLock()) {
@@ -35,7 +35,7 @@ if (!app.requestSingleInstanceLock()) {
 log.initialize({ spyRendererConsole: true })
 log.errorHandler.startCatching()
 log.eventLogger.startLogging()
-log.info(`Starting Numara... [v${app.getVersion()}] ${app.isPackaged ? '' : '(Dev)'}`)
+log.info(`Starting NuMarathon... [v${app.getVersion()}] ${app.isPackaged ? '' : '(Dev)'}`)
 
 // Check for startup `.num` file argument on Windows/Linux
 const startFile = getNumFilePath(process.argv)
@@ -44,8 +44,8 @@ if (startFile) {
   queueOrOpenFile(startFile)
 }
 
-app.setAppUserModelId('com.numara.app')
-app.userAgentFallback = app.userAgentFallback.replace(/\s+(?:Electron|numara)\/\S+/gi, '')
+app.setAppUserModelId('com.numarathon.app')
+app.userAgentFallback = app.userAgentFallback.replace(/\s+(?:Electron|numarathon)\/\S+/gi, '')
 
 const openAppWindow = () => createAppWindow({ onWindowCreated: updateTrayState, onWindowClosed: resetRendererReady })
 
@@ -79,8 +79,8 @@ app.on('before-quit', (event) => {
       buttons: ['Cancel', 'Quit'],
       defaultId: 0,
       cancelId: 0,
-      title: 'Quit Numara',
-      message: 'Are you sure you want to quit Numara?',
+      title: 'Quit NuMarathon',
+      message: 'Are you sure you want to quit NuMarathon?',
       detail: `This will close the calculator and remove it from the ${isMac ? 'menu bar' : 'system tray'}.`
     }
 

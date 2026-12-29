@@ -1,4 +1,4 @@
-import { name } from '../../../package.json'
+import { productName } from '../../../package.json'
 import { escapeHTML } from '../core/utils.js'
 import { dom } from '../dom.js'
 import { cm } from '../editor/index.js'
@@ -71,7 +71,7 @@ export function setupPrintArea() {
     })
 
     printArea.innerHTML = `
-      <div class="printTitle">${name}</div>
+      <div class="printTitle">${productName}</div>
       <table
         class="printPage ${app.settings.rulers ? 'printRulers' : ''}"
         style="

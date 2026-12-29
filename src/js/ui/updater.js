@@ -84,7 +84,7 @@ export function initAppUpdate() {
 
       case 'notAvailable':
         isUpdateCheckActive = false
-        updateStatusMessage('Numara is up to date.')
+        updateStatusMessage('NuMarathon is up to date.')
         break
       case 'downloading':
         isUpdateCheckActive = true

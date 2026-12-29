@@ -1,9 +1,14 @@
 <div align="center">
-  <img width="200" alt="Numara Calculator" src="https://github.com/user-attachments/assets/e6032c8f-a1e0-4c96-a686-9d29017baa36" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="src/assets/logo-dark.png" />
+    <img width="200" alt="NuMarathon Calculator" src="src/assets/logo-light.png" />
+  </picture>
   <p></p>
 
 [![Release](https://www.shieldcn.dev/github/release/bornova/numara-calculator.svg?size=sm&font=roboto&mode=dark)](https://github.com/bornova/numara-calculator/releases/latest)
 </div>
+
+> **NuMarathon** is a fork of [Numara](https://github.com/bornova/numara-calculator) by Timur Atalay that adds Python-style exponents (`3**3`). The release, download and web app links below lead to the original Numara.
 
 ##
 
@@ -25,12 +30,12 @@ and on the web at https://numara.io
 ##
 
 <div align="center">
-  <h3>Why Numara?</h3>
+  <h3>Why NuMarathon?</h3>
 </div>
 
-Traditional calculators slow you down with buttons, modes, and rigid workflows. Numara takes a different approach: it treats math like writing. By combining a clean text-entry interface with real-time evaluation, Numara offers a faster, more natural way to calculate.
+Traditional calculators slow you down with buttons, modes, and rigid workflows. NuMarathon takes a different approach: it treats math like writing. By combining a clean text-entry interface with real-time evaluation, NuMarathon offers a faster, more natural way to calculate.
 
-Whether you're jotting down quick arithmetic, testing formulas, converting units and currencies, or organizing multi-page notes with numbers, Numara keeps you in the flow.
+Whether you're jotting down quick arithmetic, testing formulas, converting units and currencies, or organizing multi-page notes with numbers, NuMarathon keeps you in the flow.
 
 📝 **Notepad-Style Interface**
 
@@ -57,7 +62,7 @@ Whether you're jotting down quick arithmetic, testing formulas, converting units
 
 📈 **Function Plotting**
 
-- Plot single or multi-series mathematical functions directly within Numara.
+- Plot single or multi-series mathematical functions directly within NuMarathon.
 - Zoom, pan, toggle derivatives and grid lines, and customize plot domains to explore how expressions behave.
 
 🔓 **Open Source & Offline-First**

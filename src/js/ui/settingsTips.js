@@ -5,12 +5,12 @@ import { isMac, isMobile } from '../state/env.js'
 
 // Settings tooltips for settings in the application
 const settingsTooltips = {
-  alwaysOnTop: 'Keep Numara on top of all other windows on the screen. (Default: Disabled)',
+  alwaysOnTop: 'Keep NuMarathon on top of all other windows on the screen. (Default: Disabled)',
   showTray: isMac
-    ? 'Keep Numara in the menu bar. (Default: Disabled)'
-    : 'Keep Numara in the system tray. (Default: Disabled)',
-  openAtLogin: 'Start Numara automatically when logging into the computer. (Default: Disabled)',
-  escToClose: 'Close or hide Numara window when pressing the Escape key. (Default: Disabled)',
+    ? 'Keep NuMarathon in the menu bar. (Default: Disabled)'
+    : 'Keep NuMarathon in the system tray. (Default: Disabled)',
+  openAtLogin: 'Start NuMarathon automatically when logging into the computer. (Default: Disabled)',
+  escToClose: 'Close or hide NuMarathon window when pressing the Escape key. (Default: Disabled)',
   answerPosition: 'Position of the answer display area. (Default: Left)',
   autocomplete: 'Enable or disable autocomplete suggestions when typing expressions. (Default: Enabled)',
   closeBrackets: 'Automatically insert closing brackets when opening brackets are typed. (Default: Enabled)',

@@ -1,7 +1,7 @@
 {
   "id": "numara-calculator",
-  "name": "Numara Calculator",
-  "short_name": "Numara",
+  "name": "NuMarathon Calculator",
+  "short_name": "NuMarathon",
   "description": "A simple but powerful notepad calculator that gives answers as you type.",
   "categories": ["productivity", "utilities"],
   "lang": "en",

@@ -82,7 +82,7 @@ export function promptImportPage() {
   if (!win) return
 
   const file = dialog.showOpenDialogSync(win, {
-    filters: [{ name: 'Numara', extensions: ['num'] }],
+    filters: [{ name: 'NuMarathon', extensions: ['num'] }],
     properties: ['openFile'],
     title: 'Import Page'
   })
@@ -113,7 +113,7 @@ export function setupFileHandlers() {
 
     const file = dialog.showSaveDialogSync(win, {
       defaultPath: fileName,
-      filters: [{ name: 'Numara', extensions: ['num'] }],
+      filters: [{ name: 'NuMarathon', extensions: ['num'] }],
       title: 'Export Page'
     })
 

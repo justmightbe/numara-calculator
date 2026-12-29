@@ -1,6 +1,6 @@
 import UIkit from 'uikit'
 
-import { name } from '../../../package.json'
+import { productName } from '../../../package.json'
 import { calculate } from '../calc/calcManager.js'
 import { syncOutputHeights } from '../calc/outputRenderer.js'
 import { escapeHTML } from '../core/utils.js'
@@ -26,7 +26,7 @@ export function setupHeaders() {
 
   dom[`header${inactive}`].remove()
   dom[`header${active}`].style.display = 'block'
-  dom[`header${active}Title`].textContent = name
+  dom[`header${active}Title`].textContent = productName
 }
 
 /**

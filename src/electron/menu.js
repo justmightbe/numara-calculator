@@ -28,11 +28,11 @@ export function updateTrayState() {
     if (!tray) {
       const contextMenu = Menu.buildFromTemplate([
         {
-          label: 'Show Numara',
+          label: 'Show NuMarathon',
           click: showAndFocusWindow
         },
         {
-          label: 'Hide Numara',
+          label: 'Hide NuMarathon',
           click: () => getWindow()?.hide()
         },
         { type: 'separator' },
@@ -54,7 +54,7 @@ export function updateTrayState() {
         }
 
         tray = new Tray(trayIcon)
-        tray.setToolTip('Numara Calculator')
+        tray.setToolTip('NuMarathon Calculator')
 
         if (isMac || isWin) {
           tray.on('right-click', () => {

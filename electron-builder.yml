@@ -1,5 +1,5 @@
 # Application ID
-appId: com.numara.app
+appId: com.numarathon.app
 
 # Artifact name pattern
 artifactName: '${productName}-${version}-${arch}.${ext}'
@@ -77,7 +77,7 @@ nsis:
 # File associations configuration
 fileAssociations:
   - ext: num
-    name: Numara Document
+    name: NuMarathon Document
     role: Editor
-    description: Numara calculation file
+    description: NuMarathon calculation file
     mimeType: application/x-numara
